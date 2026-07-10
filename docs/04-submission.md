@@ -4,8 +4,8 @@
 
 **ツール名:** めんどリネーム  
 **概要:** 提出前のファイル名一括変更 + ZIP化（ブラウザ完結）  
-**リポジトリ:** （GitHub作成後に記入）  
-**公開URL:** （Vercelデプロイ後に記入）  
+**リポジトリ:** https://github.com/h9are0ku8-lgtm/mendo-rename  
+**公開URL:** https://mendo-rename.vercel.app  
 **記事URL:** （公開後に記入）  
 
 ### 進捗
@@ -13,6 +13,7 @@
 - [x] 要件定義書
 - [x] 最小実装（リネーム + ZIP）
 - [x] 単体テスト
+- [x] GitHub / Vercel 公開
 - [ ] 記事公開
 - [ ] 提出フォーム報告
 
